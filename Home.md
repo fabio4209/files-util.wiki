@@ -1,6 +1,6 @@
 operacoes em arquivos
 
-## Path Operations: https://goo.gl/R8IcMu   
+* Path Operations: https://goo.gl/R8IcMu   
 atenção especial para a sessão "What Is a Glob?"
 
 
