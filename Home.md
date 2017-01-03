@@ -6,8 +6,7 @@ Path Operations: https://goo.gl/R8IcMu
 
 **Escrever em arquivos pequenos**
 
-Java Nio Write File Example: https://goo.gl/dPNNsR
-
+Java Nio Write File Example: https://goo.gl/dPNNsR   
 It is not a good idea to use a method like this to write larger files, due to its reliance on byte arrays
 
 ```java
