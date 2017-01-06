@@ -1,5 +1,8 @@
 operacoes em arquivos
 
+<http://www.java2s.com/Tutorials/Java/Java_io/1010__Java_nio_Files_Content.htm>
+
+
 * Path Operations: https://goo.gl/R8IcMu   
 atenção especial para a sessão "What Is a Glob?"
 
