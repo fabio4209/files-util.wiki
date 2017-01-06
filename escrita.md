@@ -1,0 +1,2 @@
+* StandardOpenOption.WRITE   
+    Because we use the StandardOpenOption.WRITE we have to make sure that the file to be written is exists. If the file is not available we will get error like java.nio.file.NoSuchFileException.
