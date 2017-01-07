@@ -1,6 +1,4 @@
-<a href="http://www.uol.com.br/" target="_blank">example</a>
-
-operacoes em arquivos
+# Operações em Arquivos
 
 <http://www.java2s.com/Tutorials/Java/Java_io/1010__Java_nio_Files_Content.htm>
 
