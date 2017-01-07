@@ -17,7 +17,7 @@
      Files.newByteChannel(path, options)
 ```
 
-* CREATE    
+* StandardOpenOption.CREATE    
     Cria se não existir
 
 * StandardOpenOption.WRITE   
